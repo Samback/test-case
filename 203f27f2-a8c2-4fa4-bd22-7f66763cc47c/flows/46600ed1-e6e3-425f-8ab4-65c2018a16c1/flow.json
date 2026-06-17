@@ -6,26 +6,38 @@
       {
         "id": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
         "position": {
-          "x": 22.569427207055327,
-          "y": -311.44536887404803
+          "x": -179.93057279294467,
+          "y": -368.44536887404803
         },
         "kind": "point",
         "point": {
           "title": "1243214321",
           "description": "",
-          "imageAssetIds": [],
-          "inputs": [],
+          "imageAssetIds": [
+            "b744c994-ecf2-4fd7-9845-0b6fdb11a0b6",
+            "d5a20059-7f60-41cb-afe8-d67b839f82af",
+            "0bb5d0e9-8306-4b12-829b-d92a7073c7dd"
+          ],
+          "inputs": [
+            {
+              "id": "ba03fc58-a6e9-411a-bc46-5d3d33a3145c",
+              "label": "Pin Code",
+              "type": "text",
+              "value": "123456"
+            }
+          ],
           "expected": [],
           "branches": [
-            "next"
+            "next",
+            "next 2"
           ]
         }
       },
       {
         "id": "df233d0e-5da7-4e53-a895-0a7d913206ae",
         "position": {
-          "x": 296.0417157781035,
-          "y": -214.43165668034715
+          "x": 131.04171577810348,
+          "y": -415.43165668034715
         },
         "kind": "point",
         "point": {
@@ -38,6 +50,60 @@
             "next"
           ]
         }
+      },
+      {
+        "id": "27454e9b-0734-4039-894f-b42096607868",
+        "position": {
+          "x": 174.8513564542599,
+          "y": -197.86149550758824
+        },
+        "kind": "point",
+        "point": {
+          "title": "09876",
+          "description": "",
+          "imageAssetIds": [],
+          "inputs": [],
+          "expected": [],
+          "branches": [
+            "next"
+          ]
+        }
+      },
+      {
+        "id": "67b1ab9b-44c9-4853-bbfd-0b605d2c44ec",
+        "position": {
+          "x": 731.8126583897276,
+          "y": -174.43533077124323
+        },
+        "kind": "end",
+        "outcome": "Failure"
+      },
+      {
+        "id": "2a379926-cc1f-47b5-b6c0-3b02ecfaa485",
+        "position": {
+          "x": 403.30557149257936,
+          "y": -415.02184865366246
+        },
+        "kind": "point",
+        "point": {
+          "title": "5678",
+          "description": "",
+          "imageAssetIds": [],
+          "inputs": [],
+          "expected": [],
+          "branches": [
+            "next"
+          ]
+        }
+      },
+      {
+        "id": "fcc54f68-bc03-49db-aa84-169178e99cd3",
+        "position": {
+          "x": 700.086711038595,
+          "y": -393.65607940609067
+        },
+        "kind": "end",
+        "outcome": "Success"
       }
     ],
     "edges": [
@@ -46,12 +112,121 @@
         "from": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
         "to": "df233d0e-5da7-4e53-a895-0a7d913206ae",
         "fromHandle": "next"
+      },
+      {
+        "id": "ff571e18-7673-475f-bf89-1bab3371e282",
+        "from": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
+        "to": "27454e9b-0734-4039-894f-b42096607868",
+        "fromHandle": "next 2"
+      },
+      {
+        "id": "8a315420-2a26-4c9a-a470-55341c1ca122",
+        "from": "df233d0e-5da7-4e53-a895-0a7d913206ae",
+        "to": "2a379926-cc1f-47b5-b6c0-3b02ecfaa485",
+        "fromHandle": "next"
+      },
+      {
+        "id": "3cef7d92-f4da-4d96-bd90-915e3c716633",
+        "from": "2a379926-cc1f-47b5-b6c0-3b02ecfaa485",
+        "to": "fcc54f68-bc03-49db-aa84-169178e99cd3",
+        "fromHandle": "next",
+        "label": "next"
+      },
+      {
+        "id": "60d146ad-d73c-4063-8bf0-e5757ef1b661",
+        "from": "27454e9b-0734-4039-894f-b42096607868",
+        "to": "67b1ab9b-44c9-4853-bbfd-0b605d2c44ec",
+        "fromHandle": "next",
+        "label": "next"
       }
     ]
   },
   "entryNodeId": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
-  "assets": [],
+  "assets": [
+    {
+      "id": "b744c994-ecf2-4fd7-9845-0b6fdb11a0b6",
+      "filename": "Locker Selection â Selected State.png",
+      "mime": "image/png"
+    },
+    {
+      "id": "d5a20059-7f60-41cb-afe8-d67b839f82af",
+      "filename": "photo_2026-06-17 14.18.09.jpeg",
+      "mime": "image/jpeg"
+    },
+    {
+      "id": "0bb5d0e9-8306-4b12-829b-d92a7073c7dd",
+      "filename": "photo_2026-06-15 15.47.40.jpeg",
+      "mime": "image/jpeg"
+    }
+  ],
   "valueSets": [],
-  "runs": [],
-  "bugs": []
+  "runs": [
+    {
+      "id": "6fab3830-ea88-4add-b169-287316cccf0e",
+      "valueSetId": null,
+      "startedAt": "2026-06-17T22:42:27.431Z",
+      "finishedAt": "2026-06-17T22:42:34.431Z",
+      "status": "failed",
+      "actualOutcome": "Success",
+      "steps": [
+        {
+          "nodeId": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        },
+        {
+          "nodeId": "df233d0e-5da7-4e53-a895-0a7d913206ae",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        },
+        {
+          "nodeId": "2a379926-cc1f-47b5-b6c0-3b02ecfaa485",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        }
+      ]
+    }
+  ],
+  "bugs": [
+    {
+      "id": "99099105-7e72-45f8-834f-c46835e7d629",
+      "createdAt": "2026-06-17T22:43:15.832Z",
+      "title": "This is test bug",
+      "description": "We get not success",
+      "expected": "3",
+      "actual": "5",
+      "attachmentAssetIds": [],
+      "steps": [
+        {
+          "nodeId": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        },
+        {
+          "nodeId": "df233d0e-5da7-4e53-a895-0a7d913206ae",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        },
+        {
+          "nodeId": "2a379926-cc1f-47b5-b6c0-3b02ecfaa485",
+          "branchTaken": "next",
+          "result": "pending",
+          "note": "",
+          "actuals": []
+        }
+      ],
+      "runId": "6fab3830-ea88-4add-b169-287316cccf0e",
+      "valueSetId": null
+    }
+  ]
 }
