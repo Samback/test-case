@@ -6,8 +6,26 @@
       {
         "id": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
         "position": {
-          "x": 150.56942720705533,
-          "y": 80.05463112595197
+          "x": -182.43057279294467,
+          "y": 71.55463112595197
+        },
+        "kind": "point",
+        "point": {
+          "title": "Untitled",
+          "description": "",
+          "imageAssetIds": [],
+          "inputs": [],
+          "expected": [],
+          "branches": [
+            "next"
+          ]
+        }
+      },
+      {
+        "id": "df233d0e-5da7-4e53-a895-0a7d913206ae",
+        "position": {
+          "x": 267.06942720705536,
+          "y": 94.81244362595197
         },
         "kind": "point",
         "point": {
@@ -22,7 +40,14 @@
         }
       }
     ],
-    "edges": []
+    "edges": [
+      {
+        "id": "ab9a5b8c-1b69-4266-90f7-7afc7f7e6e3b",
+        "from": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
+        "to": "df233d0e-5da7-4e53-a895-0a7d913206ae",
+        "fromHandle": "next"
+      }
+    ]
   },
   "entryNodeId": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
   "assets": [],
