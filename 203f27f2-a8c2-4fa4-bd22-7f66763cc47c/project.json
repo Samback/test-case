@@ -1,0 +1,18 @@
+{
+  "id": "203f27f2-a8c2-4fa4-bd22-7f66763cc47c",
+  "name": "Max Test",
+  "schemaVersion": 3,
+  "createdAt": "2026-06-17T15:59:24.189Z",
+  "updatedAt": "2026-06-17T15:59:31.639Z",
+  "templates": [],
+  "settings": {
+    "cardImageMode": "background",
+    "cardOverlayOpacity": 0.6
+  },
+  "flows": [
+    {
+      "id": "46600ed1-e6e3-425f-8ab4-65c2018a16c1",
+      "name": "Com 1"
+    }
+  ]
+}
