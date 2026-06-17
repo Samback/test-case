@@ -2,10 +2,29 @@
   "id": "46600ed1-e6e3-425f-8ab4-65c2018a16c1",
   "name": "Com 1",
   "graph": {
-    "nodes": [],
+    "nodes": [
+      {
+        "id": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
+        "position": {
+          "x": -49.43057279294467,
+          "y": 34.55463112595197
+        },
+        "kind": "point",
+        "point": {
+          "title": "Untitled",
+          "description": "",
+          "imageAssetIds": [],
+          "inputs": [],
+          "expected": [],
+          "branches": [
+            "next"
+          ]
+        }
+      }
+    ],
     "edges": []
   },
-  "entryNodeId": null,
+  "entryNodeId": "b71cba63-b67b-4681-9e87-ff86ad62fa77",
   "assets": [],
   "valueSets": [],
   "runs": [],
